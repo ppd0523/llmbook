@@ -18,3 +18,4 @@
 1. [Canon EDSDK 카메라 제어 매뉴얼](./canon-edsdk-guide/index.md)
 1. [처음부터 구현하며 배우는 PyTorch PPO](./pytorch-ppo-learning/index.md)
 1. [원반 위 공으로 배우는 Isaac Lab 강화학습](./isaac-lab-ball-on-plate/index.md)
+1. [eBPF 입문: Linux 이벤트 관측](./ebpf-foundations/index.md)
