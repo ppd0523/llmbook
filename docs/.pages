@@ -13,6 +13,7 @@ nav:
   - robotics-kinematics-foundations
   - robotics-manipulator-kinematics
   - humanoid-balance-and-whole-body-ik
+  - humanoid-slam-foundations
   - canon-edsdk-guide
   - pytorch-ppo-learning
   - isaac-lab-ball-on-plate
